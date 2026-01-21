@@ -1,0 +1,5 @@
+natural_gas_separator = "Apple"
+yamal_oil_refinery = ["Oilgas", "Oil+1","OIL"]
+v_for_the_gas_flow = 125.5
+
+print(f"На заводы {yamal_oil_refinery} были доставлены {natural_gas_separator}, которые могу работать с большим объемом материала, при условии не превышения лимита скорости в {v_for_the_gas_flow}")
